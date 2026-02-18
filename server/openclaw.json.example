@@ -1,0 +1,41 @@
+{
+  "gateway": {
+    "port": 18789,
+    "http": {
+      "endpoints": {
+        "chatCompletions": {
+          "enabled": true
+        }
+      }
+    },
+    "auth": {
+      "mode": "token",
+      "token": "YOUR_OPENCLAW_TOKEN_HERE"
+    }
+  },
+  "models": [
+    {
+      "id": "gemini-2-flash",
+      "name": "Gemini 2.0 Flash",
+      "provider": {
+        "name": "google",
+        "model": "gemini-2.0-flash-exp",
+        "apiKey": "YOUR_GOOGLE_API_KEY"
+      }
+    },
+    {
+      "id": "claude-sonnet",
+      "name": "Claude Sonnet 4.5",
+      "provider": {
+        "name": "anthropic",
+        "model": "claude-sonnet-4-5",
+        "apiKey": "YOUR_ANTHROPIC_API_KEY"
+      }
+    }
+  ],
+  "skills": {
+    "install": {
+      "nodeManager": "pnpm"
+    }
+  }
+}
